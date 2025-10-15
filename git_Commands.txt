@@ -1,0 +1,19 @@
+Git commands
+
+Here are some of the most frequently used Git commands, essential for daily version control workflows:
+
+git init: Initializes a new Git repository in the current directory.
+git clone <repository_url>: Creates a local copy of a remote Git repository.
+git add <file_name> / git add .: Stages changes in specified files or all changes in the current directory for the next commit.
+git commit -m "Commit message": Records the staged changes to the local repository with a descriptive message.
+git status: Shows the current state of the repository, including modified, staged, and untracked files.
+git branch: Lists all local branches.
+git branch <branch_name>: Creates a new branch.
+git checkout <branch_name>: Switches to a different branch.
+git merge <branch_name>: Integrates changes from a specified branch into the current branch.
+git pull: Fetches changes from the remote repository and merges them into the current local branch. 
+git push: Uploads local commits to the remote repository.
+git log: Displays the commit history of the current branch.
+git diff: Shows the differences between unstaged changes or between commits/branches.
+git reset <file_name>: Unstages a file while preserving its content.
+git stash: Temporarily saves changes that are not ready to be committed, allowing you to switch contexts.
